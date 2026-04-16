@@ -1,0 +1,66 @@
+
+.hero {
+   min-height: calc(100vh - 56px);
+   background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/capilla-hero.png') center/cover no-repeat;
+   background-size: cover;       /* Hace que la imagen cubra todo el espacio */
+}
+
+
+
+.hero-title {
+   font-weight: 700;
+   color: var(--text-white);
+   line-height: 1.15;
+   margin-top: 16px;
+   text-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-description {
+   font-size: 1.1rem;
+   color: rgba(255, 255, 255, 0.85);
+   max-width: 550px;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+.schedules {
+   min-height: 100vh;
+   background: var(--bg-body);
+}
+
+.table-card {
+   background: var(--bg-white);
+   border-radius: 20px;
+   padding: 28px;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+   border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.table-card-title {
+   font-size: 1.2rem;
+   margin-bottom: 20px;
+   padding-bottom: 12px;
+}
+/* Fondo del footer en marrón oscuro */
+.footer-custom {
+   background-color: #3E2723 ; /* Marrón tierra muy oscuro */
+}
+
+/* Color para los títulos y los iconos sociales */
+.text-brown-light {
+   color: #D7CCC8 ; /* Un crema/marrón muy claro para que resalte */
+}
+
+/* Si quieres que los iconos cambien de color al pasar el mouse */
+.text-brown-light:hover {
+   color: #ffffff;
+}
+.btn-primary {
+   background-color: #5D4037;
+   border-color: #5D4037
+}
+
+.btn-primary:hover {
+   background-color: #3E2723;
+   border-color: #5D4037
+}
